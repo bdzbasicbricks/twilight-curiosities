@@ -10,7 +10,9 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TwilightCuriosities.MODID);
 
     //Here is where the items are registered
-    public static final DeferredItem<Item> EXAMPLEITEM = ITEMS.register("example_item", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> LEAD_INGOT = ITEMS.register("lead_ingot", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> PHYTO_INGOT = ITEMS.register("phyto_ingot", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> GEO_INGOT = ITEMS.register("geo_ingot", () -> new Item(new Item.Properties()));
 
 
 
