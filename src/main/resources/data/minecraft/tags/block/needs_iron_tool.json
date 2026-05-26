@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "curiosities:lead_ore",
+    "curiosities:deepslate_lead_ore",
+    "curiosities:lead_block"
+  ]
+}

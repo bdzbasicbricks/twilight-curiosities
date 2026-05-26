@@ -1,0 +1,36 @@
+package com.bdzbasicbricks.curiosities.item;
+
+import com.bdzbasicbricks.curiosities.TwilightCuriosities;
+import com.bdzbasicbricks.curiosities.block.ModBlocks;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+import java.util.function.Supplier;
+
+public class ModTabs {
+    public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, TwilightCuriosities.MODID);
+
+    public static void register(IEventBus eventBus) {
+        CREATIVE_MODE_TAB.register(eventBus);
+
+
+    }
+
+    public static final Supplier<CreativeModeTab> CURIOSITIES_TAB = CREATIVE_MODE_TAB.register("twilight_curiosities_tab",() ->
+            CreativeModeTab.builder()
+                    .icon(() -> new ItemStack(ModItems.LEAD_INGOT.get()))
+                    .title(Component.translatable("creativetab.curiosities.twilight_curiosities_tab"))
+                    .displayItems(((itemDisplayParameters, output) -> {
+                        output.accept(ModBlocks.LEAD_ORE);
+                        output.accept(ModBlocks.DEEPSLATE_LEAD_ORE);
+                        output.accept(ModItems.RAW_LEAD);
+                        output.accept(ModItems.LEAD_INGOT);
+                        output.accept(ModBlocks.LEAD_BLOCK);
+                        output.accept(ModItems.PHYTO_INGOT);
+                        output.accept(ModItems.GEO_INGOT);
+                    })).build());
+}

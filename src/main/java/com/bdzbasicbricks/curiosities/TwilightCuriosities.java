@@ -1,6 +1,8 @@
 package com.bdzbasicbricks.curiosities;
 
+import com.bdzbasicbricks.curiosities.block.ModBlocks;
 import com.bdzbasicbricks.curiosities.item.ModItems;
+import com.bdzbasicbricks.curiosities.item.ModTabs;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
@@ -59,11 +61,12 @@ public class TwilightCuriosities {
 
 
 
-        // Register ourselves for server and other game events we are interested in.
-        // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
-        // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
+
         NeoForge.EVENT_BUS.register(this);
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModTabs.register(modEventBus);
+
         // Register the item to a creative tab
         // modEventBus.addListener(this::addCreative);
 
@@ -77,11 +80,7 @@ public class TwilightCuriosities {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.LEAD_INGOT);
-            event.accept(ModItems.PHYTO_INGOT);
-            event.accept(ModItems.GEO_INGOT);
-        }
+
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

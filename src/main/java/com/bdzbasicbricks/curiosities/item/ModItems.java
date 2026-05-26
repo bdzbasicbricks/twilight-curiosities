@@ -13,6 +13,7 @@ public class ModItems {
     public static final DeferredItem<Item> LEAD_INGOT = ITEMS.register("lead_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> PHYTO_INGOT = ITEMS.register("phyto_ingot", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> GEO_INGOT = ITEMS.register("geo_ingot", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> RAW_LEAD = ITEMS.register("raw_lead", () -> new Item(new Item.Properties()));
 
 
 

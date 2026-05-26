@@ -1,5 +1,17 @@
 {
   "item.curiosities.lead_ingot": "Lead Ingot",
   "item.curiosities.geo_ingot": "Geo-infused Gold Ingot",
-  "item.curiosities.phyto_ingot": "Phyto-infused Gold Ingot"
+  "item.curiosities.phyto_ingot": "Phyto-infused Gold Ingot",
+  "item.curiosities.raw_lead": "Raw Lead",
+
+
+
+
+  "block.curiosities.lead_block": "Block of Lead",
+  "block.curiosities.lead_ore": "Lead Ore",
+  "block.curiosities.deepslate_lead_ore": "Deepslate Lead Ore",
+
+
+
+  "creativetab.curiosities.twilight_curiosities_tab": "Twilight Curiosities"
 }
